@@ -1,0 +1,104 @@
+{
+  "team": {
+    "name": "team-XX",
+    "members": [
+      "Omar Elkhali",
+      "Ayoub Moutik",
+      "Jamila Ouzzane"
+    ]
+  },
+  "window": 30,
+  "epochs": 30,
+  "global_batch": 256,
+  "n_params": 135585,
+  "single_process": {
+    "train_seconds": 27.5,
+    "val": {
+      "rmse": 14.345,
+      "mae": 10.603,
+      "nasa_score": 12753.242,
+      "n": 3395
+    },
+    "test": {
+      "rmse": 15.12,
+      "mae": 11.522,
+      "nasa_score": 339.63,
+      "n": 100
+    }
+  },
+  "ddp": {
+    "1": {
+      "train_seconds": 84.34,
+      "val": {
+        "rmse": 14.586,
+        "mae": 10.872,
+        "nasa_score": 13983.292,
+        "n": 3395
+      },
+      "test": {
+        "rmse": 14.949,
+        "mae": 11.524,
+        "nasa_score": 328.452,
+        "n": 100
+      }
+    },
+    "2": {
+      "train_seconds": 56.58,
+      "val": {
+        "rmse": 14.167,
+        "mae": 10.171,
+        "nasa_score": 13568.941,
+        "n": 3395
+      },
+      "test": {
+        "rmse": 15.13,
+        "mae": 11.001,
+        "nasa_score": 372.033,
+        "n": 100
+      }
+    },
+    "4": {
+      "train_seconds": 38.38,
+      "val": {
+        "rmse": 15.268,
+        "mae": 11.22,
+        "nasa_score": 17419.385,
+        "n": 3395
+      },
+      "test": {
+        "rmse": 15.71,
+        "mae": 12.619,
+        "nasa_score": 491.966,
+        "n": 100
+      }
+    }
+  },
+  "speedup": {
+    "1": 1.0,
+    "2": 1.49,
+    "4": 2.2
+  },
+  "efficiency": {
+    "1": 1.0,
+    "2": 0.75,
+    "4": 0.55
+  },
+  "spark_inference_test": {
+    "rmse": 15.13,
+    "mae": 11.001,
+    "nasa_score": 372.033,
+    "n": 100.0
+  },
+  "baseline_test": {
+    "rmse": 18.174897634357002,
+    "mae": 13.35547146384258,
+    "nasa_score": 607.9515886196301,
+    "n": 100
+  },
+  "baseline_model": "RandomForest",
+  "fallbacks_used": {
+    "todo1": false,
+    "model": false
+  },
+  "created_at": "2026-11-03 13:12:34"
+}
